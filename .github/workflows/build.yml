@@ -19,7 +19,7 @@ jobs:
 
       - name: Compilar Projeto
         run: |
-          qmake jogo_galo.pro CONFIG+=release
+          qmake JogoGaloQt.pro CONFIG+=release
           mingw32-make
 
       - name: Incluir DLLs do Windows
