@@ -1,6 +1,6 @@
 QT += core gui widgets
 
-TARGET = jogo_galo
+TARGET = JogoGaloQt
 TEMPLATE = app
 
 SOURCES += main.cpp \
