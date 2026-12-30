@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Widget</class>
+ <widget class="QWidget" name="Widget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>153</width>
+    <height>99</height>
+   </rect>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">    QWidget {
+        background-color: #1e1e2f;
+        font-family: Arial;
+    }
+
+    QPushButton {
+        background-color: #2e2e3e;
+        color: #ffffff;
+        font-size: 28px;
+        font-weight: bold;
+        border-radius: 12px;
+        border: 2px solid #444;
+    }
+
+    QPushButton:hover {
+        background-color: #3e3e5e;
+        border: 2px solid #6c63ff;
+    }
+
+    QPushButton:pressed {
+        background-color: #6c63ff;
+    }</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="0" column="0">
+    <widget class="QPushButton" name="pushButton_1"/>
+   </item>
+   <item row="0" column="1">
+    <widget class="QPushButton" name="pushButton_2"/>
+   </item>
+   <item row="0" column="2">
+    <widget class="QPushButton" name="pushButton_3"/>
+   </item>
+   <item row="1" column="0">
+    <widget class="QPushButton" name="pushButton_4"/>
+   </item>
+   <item row="1" column="1">
+    <widget class="QPushButton" name="pushButton_5"/>
+   </item>
+   <item row="1" column="2">
+    <widget class="QPushButton" name="pushButton_6"/>
+   </item>
+   <item row="2" column="0">
+    <widget class="QPushButton" name="pushButton_7"/>
+   </item>
+   <item row="2" column="1">
+    <widget class="QPushButton" name="pushButton_8"/>
+   </item>
+   <item row="2" column="2">
+    <widget class="QPushButton" name="pushButton_9"/>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
